@@ -1,0 +1,76 @@
+Welcome to the RaspberryPi wiki!
+
+
+Project description:
+====================
+My fist project is to build a replacement for the broken gsm-inceterface of my heat-pump (hp).
+
+Milestone 1: buy hardware, install s/W platform
+Milestone 2: search net for similar projects
+Milestone 3: decide language & db
+Milestone 4: decide update plan for platform
+Milestone 5: design s/w, implement & test
+
+Milestone 5 consists of several phases. 
+Each phase should be developed and tested separately.
+
+phase 1: Connect with GSM unit
+phase 2: Send SMS to GSM unit
+phase 3:   -"- and receive it into db
+phase 4: Send SMS from GSM unit
+phase 5:   -"- take data from db
+phase 6: Activate relay outputs
+phase 7:   -"- according to received SMS
+
+
+The interface should:
+ - have relay switches to be able to control the hp settings:
+    - power-on/off 
+    - different operating modes (10 degrees or normal temperature)
+ - have a/d-inputs to facilitate the connection of temperature sensors
+ - have digital inputs to facilitate connection of:
+    - humidity sensor
+    - sensors for manually override of 
+       - water pump 
+       - water heating 
+       - outdoor illumination
+
+
+
+hardware:
+========= 
+buy pi+cabinet+4GB - check 2013-10-22
+install os  - check 2013-10-22 (first reboot after NOOBS install failed, power off-on, ok)
+boot w display, kbd & mouse - check 2013-10-22
+boot w wired network - ?
+boot w wlan - ?
+buy I/O board - check
+connect i/o-board
+test function of outputs
+
+connect with huawei E1750 (Telia prepaid)
+http://shkspr.mobi/blog/2012/07/3g-internet-on-raspberry-pi-success/
+http://raspberry.arctics.se/2013/03/30/ansluta-ett-3g-usb-modem-till-raspberry-pi/
+
+battery powered ups
+
+
+
+Software:
+=========
+db to store sms addresses and logged data
+log power-fail
+log power back to normal
+log temperature indoor
+log temperature outdoor
+log temperature water
+log humididty indoor
+turnon/log hp +20C
+turnon/log hp +10C
+turnoff/log hp off
+turnon/log waterpump
+turnoff/log waterpump
+turnon/log heated water
+turnoff/log heated water
+turnon/log outdoor illumination
+turnoff/log outdoor illumination
