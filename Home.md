@@ -22,6 +22,17 @@ sounds like something worth looking into...
 Google for 'python read sms gammu' gives heaps of results
 
 
+Milestone 3:
+------------
+started 2015-01-01
+Aiming at a high level language, after browsing the web for a while, for RaspberryPi
+it seems natural with Python.
+DB to incorporate with Python isn't decided yet.
+
+by ben_nuttall » Tue Jun 10, 2014 5:29 pm
+I've written a usage guide for getting started with Python: http://www.raspberrypi.org/documentation/usage/python
+
+
 Milestone 5:
 ------------
 Milestone 5 consists of several phases.  
