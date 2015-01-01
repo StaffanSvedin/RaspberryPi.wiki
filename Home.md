@@ -12,6 +12,17 @@ Milestone 3: decide language & db
 Milestone 4: decide update plan for platform  
 Milestone 5: design s/w, implement & test  
 
+
+Milestone 2:
+------------ 
+started 2015-01-01
+found "i also install gammu, when i run gammu getallsms i saw all the incoming messages frommy dongle."
+in post by azzurogr » Fri Dec 26, 2014 8:06 pm
+sounds like something worth looking into...
+
+
+Milestone 5:
+------------
 Milestone 5 consists of several phases.  
 Each phase should be developed and tested separately.  
 
@@ -75,4 +86,3 @@ turnon/log heated water
 turnoff/log heated water  
 turnon/log outdoor illumination  
 turnoff/log outdoor illumination  
-
