@@ -1,4 +1,4 @@
-Welcome to the RaspberryPi wiki!  
+Welcome to my RaspberryPi heat pump wiki!  
 
 
 Project description:
