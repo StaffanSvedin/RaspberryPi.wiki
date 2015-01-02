@@ -3,7 +3,7 @@ Welcome to my RaspberryPi heat pump wiki!
 
 Project description:
 ====================  
-My fist project is to build a replacement for  
+My first project is to build a replacement for  
 the broken gsm-inceterface on my heat-pump (hp).  
 
 Milestone 1: buy hardware, install s/W platform  
@@ -36,7 +36,7 @@ I've written a usage guide for getting started with Python: http://www.raspberry
 Milestone 4:
 ------------
 installed   2013-10-22
-updated     2015-01-02
+updated     2015-01-02   (low on memory after upgrade on 4GB)
 next update 2015-07-01
 
 
@@ -83,7 +83,8 @@ update os - check 2015-01-02
     downloaded and installed bit torrent client on mac (utorrent)
     downloaded noob
     copied noob to sdcard
-
+  finalize installation
+    low on memory after update (only possible to install raspbian)
 
 boot w wlan - ?  
 buy I/O board - check  
