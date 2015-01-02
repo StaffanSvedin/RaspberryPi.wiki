@@ -66,7 +66,8 @@ hardware:
 buy pi+cabinet+4GB - check 2013-10-22  
 install os  - check 2013-10-22 (first reboot after NOOBS install failed, power off-on, ok)  
 boot w display, kbd & mouse - check 2013-10-22  
-boot w wired network - ?  
+boot w wired network - check 2015-01-01
+update os -   
 boot w wlan - ?  
 buy I/O board - check  
 connect i/o-board  
