@@ -4,7 +4,7 @@ Welcome to my RaspberryPi heat pump wiki!
 Project description:
 ====================  
 My fist project is to build a replacement for  
-the broken gsm-inceterface of my heat-pump (hp).  
+the broken gsm-inceterface on my heat-pump (hp).  
 
 Milestone 1: buy hardware, install s/W platform  
 Milestone 2: search net for similar projects  
@@ -31,6 +31,13 @@ DB to incorporate with Python isn't decided yet.
 
 by ben_nuttall » Tue Jun 10, 2014 5:29 pm
 I've written a usage guide for getting started with Python: http://www.raspberrypi.org/documentation/usage/python
+
+
+Milestone 4:
+------------
+installed   2013-10-22
+updated     2015-01-02
+next update 2015-07-01
 
 
 Milestone 5:
@@ -67,15 +74,17 @@ buy pi+cabinet+4GB - check 2013-10-22
 install os  - check 2013-10-22 (first reboot after NOOBS install failed, power off-on, ok)  
 boot w display, kbd & mouse - check 2013-10-22  
 boot w wired network - check 2015-01-01
-update os - 
+update os - check 2015-01-02
   format SD card:
     sdcard.org formatter downloaded and installed on mac
     4GB card quick formatted
   copy noob to card:
     downloaded noob torrent
-    downloaded and installed bit torrent client on mac (torrent)
+    downloaded and installed bit torrent client on mac (utorrent)
+    downloaded noob
+    copied noob to sdcard
 
-  
+
 boot w wlan - ?  
 buy I/O board - check  
 connect i/o-board  
