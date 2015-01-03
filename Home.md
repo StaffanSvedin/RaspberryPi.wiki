@@ -27,7 +27,8 @@ Milestone 3:
 started 2015-01-01
 Aiming at a high level language, after browsing the web for a while, for RaspberryPi
 it seems natural with Python.
-DB to incorporate with Python isn't decided yet.
+A useful library to include for managing SMS from Huawei E1750 is GAMMU.
+DB to incorporate with Python and Gammu .
 
 by ben_nuttall » Tue Jun 10, 2014 5:29 pm
 I've written a usage guide for getting started with Python: http://www.raspberrypi.org/documentation/usage/python
@@ -36,8 +37,9 @@ I've written a usage guide for getting started with Python: http://www.raspberry
 Milestone 4:
 ------------
 installed   2013-10-22
-updated     2015-01-02   (low on memory after upgrade on 4GB)
-next update 2015-07-01
+updated     2015-01-02   low on memory after upgrade on 4GB
+updated     2015-01-03   changed to old 8GB SD-HC card
+next planned update 2015-07-01
 
 
 Milestone 5:
@@ -82,12 +84,13 @@ update os - check 2015-01-02
     downloaded noob torrent
     downloaded and installed bit torrent client on mac (utorrent)
     downloaded noob
-    copied noob to sdcard
-  finalize installation
-    low on memory after update (only possible to install raspbian)
+    copied noob to sdcard (761,9 MB)
+  finalize installation (@first boot on raspberry pi)
+    low on memory after update (only possible to install raspbian, very low on memory on 4GB card)
+update os on 8GB card - check 2015-01-03
 
 boot w wlan - ?  
-buy I/O board - check  
+buy I/O board - check 2014-xx-xx 
 connect i/o-board  
 test function of outputs  
 
