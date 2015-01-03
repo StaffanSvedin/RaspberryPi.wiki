@@ -61,7 +61,10 @@ Milestone 3: decide language & db
 started 2015-01-01
 Aiming at a high level language, after browsing the web for a while, for RaspberryPi
 it seems natural with Python.
-A useful library to include for managing SMS from Huawei E1750 is GAMMU.
+A useful library to include for managing SMS from Huawei E1750 is Gammu.
+Gammu manual:
+http://wammu.eu/docs/manual/#
+
 DB to incorporate with Raspbian, Python and Gammu: MySQL, PostgreSQL? (need a small implementation).
 
 by ben_nuttall » Tue Jun 10, 2014 5:29 pm
