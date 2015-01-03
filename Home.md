@@ -50,10 +50,11 @@ battery powered ups
 Milestone 2: search net for similar projects
 ------------ 
 started 2015-01-01
-found "i also install gammu, when i run gammu getallsms i saw all the incoming messages frommy dongle."
-in post by azzurogr » Fri Dec 26, 2014 8:06 pm
-sounds like something worth looking into...
-Google for 'python read sms gammu' gives heaps of results
+Sending sms from raps:
+google for "raspberry pi sms".
+
+Using Gammu for SMS:
+google for "python read sms gammu"
 
 
 Milestone 3: decide language & db  
